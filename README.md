@@ -8,11 +8,11 @@
 
 ## 💫 About Me
 
-AI is everywhere right now, and I’m definitely interested in exploring it. But I’ve realized that to build anything meaningful, you first need strong logic.
+AI is everywhere, and I’m curious to explore what makes it work. Fascinated by how data, patterns, and algorithms come together to make AI possible.
 
-I currently build web layouts with HTML, CSS, Bootstrap, and JavaScript, while spending my time improving my problem-solving skills through DSA in Java.
+Currently exploring AI and ML, practising DSA in Java.
 
-I just enjoy figuring out how systems actually work and making sure I learn something new every day.
+Always open to learning new things, exploring ideas, and connecting with fellow tech enthusiasts.
 
 ---
 
@@ -20,10 +20,7 @@ I just enjoy figuring out how systems actually work and making sure I learn some
 
 <p align="left">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 </p>
 
 ---
@@ -36,6 +33,9 @@ I just enjoy figuring out how systems actually work and making sure I learn some
   </a>
   <a href="https://leetcode.com/u/ajith-a-g-016" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://www.codechef.com/users/ajith_a_g_016" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=CodeChef&logoColor=white" alt="CodeChef" />
   </a>
   <a href="https://github.com/Ajith-A-G-016" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
